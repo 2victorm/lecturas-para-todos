@@ -2,8 +2,6 @@
 
 Sistema web de consulta para la biblioteca **Lecturas para Todos**: permite ver los usuarios con los libros que tienen en préstamo y filtrar los libros por género, con el detalle de copias prestadas y disponibles. Proyecto de la **Evaluación Final Transversal** de Desarrollo Frontend II (PFY2202).
 
-> Solo lista información (sin login ni operaciones de creación, modificación o eliminación). Los datos son de ejemplo.
-
 ## Tecnologías
 
 | Área | Tecnología |
